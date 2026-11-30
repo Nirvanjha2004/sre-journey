@@ -26,4 +26,4 @@ COPY --from=builder app/dist ./dist
 
 USER node
 
-RUN ["node", "dist/health-app.js"] 
+CMD ["node", "dist/health-app.js"] 
