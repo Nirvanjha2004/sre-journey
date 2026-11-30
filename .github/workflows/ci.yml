@@ -20,13 +20,16 @@ jobs:
           node-version: 22
 
       - name: Install dependencies
+        working-directory: ./day_05
         run: npm ci
 
       - name: Run lint
+        working-directory: ./day_05
         run: npm run lint
 
       - name: Run tests
+        working-directory: ./day_05
         run: npm test
 
       - name: Build Docker image
-        run: docker build -t health-app .
+        run: docker build -t myapp ./day_05
