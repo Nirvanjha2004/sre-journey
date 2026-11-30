@@ -1,4 +1,4 @@
-name : api-redis-postgres
+name : health-app
 services:
   backend:
     build: .
@@ -19,13 +19,13 @@ services:
       POSTGRES_USER: admin
       POSTGRES_PASSWORD: secret
       POSTGRES_DB: health-app
-    volume:
+    volumes:
       - postgres_data:/var/lib/postgresql/data
 
   redis:
     image: redis:7
 
-  volumes:
-    postgres_data:
+volumes:
+  postgres_data:
 
 
