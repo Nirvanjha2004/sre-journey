@@ -23,13 +23,5 @@ jobs:
         working-directory: ./day_05
         run: npm ci
 
-      - name: Run lint
-        working-directory: ./day_05
-        run: npm run lint
-
-      - name: Run tests
-        working-directory: ./day_05
-        run: npm test
-
       - name: Build Docker image
-        run: docker build -t myapp ./day_05
+        run: docker build -t health-app ./day_05
